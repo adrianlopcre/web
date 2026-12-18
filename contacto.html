@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2><a href="mailto:adrian.lopre@educa.jcyl.es"><h1>Contacto</h1></a></h2>
+    <a href="index.html">Inicio</a>
+    <h2>Formulario de registro de usuario</h2>
+    <form action="#" method="POST">
+        <div>
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre_usuario">
+        </div>
+        <br>
+        <div>
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo_usuario">
+        </div>
+        <br>
+        <div>
+            <label for="clave">Contraseña:</label>
+            <input type="password" id="clave" name="password_usuario">
+        </div>
+        <br>
+        <div>
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" name="edad_usuario">
+        </div>
+    </form>
+    <form action="#" method="POST">
+        <div>
+            <label for="curso">Selecciona Modalidad</label>
+            <select name="modalidad" id="modalidad" required>
+                <option value="">-- Elige una opción --</option>
+                <option value="ciencias">Ciencias y tecnología</option>
+                <option value="humanidades">Humanidades y Ciencias Sociales</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <p>Turno:</p>
+            <input type="radio" id="mañana" value="mañana">
+            <label for="mañana">Mañana</label>
+            <input type="radio" id="tarde" name="turno" value="tarde">
+            <label for="tarde">Tarde</label>
+        </div>
+        <br>
+        <div>
+            <label for="comentarios">Comentarios:</label><br>
+            <textarea name="comentarios" id="comentarios" rows="4" cols="30" placeholder="Escribe tu mensaje..."></textarea>
+        </div>
+        <button type="submit" >Enviar Registro</button>
+    </form>
+        
+    <script src="ia.js"></script>
+</body>
+</html>

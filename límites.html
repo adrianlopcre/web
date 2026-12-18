@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Límites</title>
+    <style>
+        .contenedor-zonas {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+        }
+    
+        .zona {
+            flex: 1;
+            border: 1px solid#ccc;
+            padding: 15px;
+            border-radius: 6px;
+        }
+    
+        .zona input[type="text"] {
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 16px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><b>Bienvenido</b></h1>
+    </header>
+    <article>El límite matemático es el valor al que se aproxima una función o una sucesión a medida que su variable de entrada se
+    acerca a un punto específico.</article>
+    <a href="index.html">Inicio</a>
+    <img src="geralt-mathematics-757566_1920.jpg" alt="Imagen relacionada a las Funciones algebraicas" width="400"
+    height="200">
+     <section class="panel controls">
+      <div class="input-row">
+        <label for="fnInput" class="fx-label">f(x) =</label>
+        <input id="fnInput" type="text" value="|x^2 - 4|" placeholder="Ej: |x - 2|, x^3 - 3*x, sin(x), ln(x + 2)" />
+        <button id="analyzeBtn" type="button" class="btn primary">Analizar</button>
+      </div>
+
+      <div class="presets">
+        <span>Ejemplos:</span>
+        <button type="button" class="chip" data-fn="|x - 2|">Valor absoluto</button>
+        <button type="button" class="chip" data-fn="|x^2 - 4|">Valor abs. cuadrático</button>
+        <button type="button" class="chip" data-fn="x^3 - 3*x">Cúbica</button>
+        <button type="button" class="chip" data-fn="(x^2 - 1)/(x - 2)">Racional</button>
+        <button type="button" class="chip" data-fn="2*sin(x) + cos(2*x)">Trigonométrica</button>
+        <button type="button" class="chip" data-fn="ln(x + 3)">Logaritmo</button>
+      </div>
+
+      <div class="range-row">
+        <label>Eje X:
+          <input id="xMin" type="number" value="-10" step="1" /> a
+          <input id="xMax" type="number" value="10" step="1" />
+        </label>
+        <label>Eje Y:
+          <input id="yMin" type="number" value="-6" step="1" /> a
+          <input id="yMax" type="number" value="6" step="1" />
+        </label>
+      </div>
+      <p id="errorMsg" class="error" hidden></p>
+    </section>
+
+    <section class="main-layout">
+      <div class="panel chart-panel">
+        <canvas id="graphCanvas" width="540" height="430"></canvas>
+      </div>
+
+      <div class="cards-grid" id="report"></div>
+    </section>
+  </main>
+    <script src="ia.js"></script>
+</body>
+</html>
